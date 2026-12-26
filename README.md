@@ -1,10 +1,8 @@
 ### Hi, I'm Jessica 👋🏽
 
+I'm an applied research scientist with expertise in natural language processing (NLP) and machine learning, and my passion is working out how a language model should represent world knowledge. I've pursued this question across four generations of word representations, from static to dynamic contextualised word embeddings, and my goal is to contribute the next embedding type, to move current LLMs into their next era.
 
-I'm a Computer Scientist with MSc in Machine Learning and Natural Language Processing. My main activities are Language Modeling, Representation Learning, and Semantic Modeling. I'm enrolled in a part-time Ph.D. in Social Data Science at Oxford University.
+- 💻 I work as a Lead Data Scientist (NLP), leading applied research on LLMs, where I train, evaluate and deploy language models.
+- 🎓 I have an MSc in Machine Learning and NLP, and I'm doing a part-time PhD at the University of Oxford, with NLP as my research area.
 
-- 💻 I’ve been working as a Machine Learning Engineer focusing on NLP. I help companies to create valuable data-driven solutions, using advanced techniques.
-- 🌱 My AI passion is to discover meaningful ways to represent knowledge, taking advantage of Machine and Deep Learning algorithms and techniques.
-- 🔭 You'll probably find me at intersections. I'm an interdisciplinarity advocate. I tend to see vector representations as Thought Vectors (a term popularized by Geoffrey Hinton) and I believe that in the future we will be able to model Thought Systems through Social Data Science and NLP.
-
-Find me on [linkedin](https://www.linkedin.com/in/jessica-rodrigues-silva/).
+Find me on [LinkedIn](https://www.linkedin.com/in/jessica-rodrigues-silva/) and [Google Scholar](https://scholar.google.com/citations?user=yf4-SVwAAAAJ).
